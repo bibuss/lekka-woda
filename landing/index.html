@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lekka Woda landing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#faf9f6;--ink:#182b36;--mute:#52636d;--co:#1450c8;--cod:#103f9e;--line:#d8e1e3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Manrope,system-ui,sans-serif;font-weight:600;margin:0}
+h1{font-size:clamp(34px,4.4vw,48px);line-height:1.12;letter-spacing:-.025em;max-width:20ch}
+h2{font-size:clamp(28px,3vw,36px);line-height:1.18;letter-spacing:-.02em}
+p{margin:0 0 16px;max-width:56ch}
+img{display:block;width:100%;max-width:100%;border-radius:8px;object-fit:cover}
+.w{max-width:1040px;margin:0 auto;padding-inline:max(5vw,16px)}
+header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:8px;font:600 20px Manrope,sans-serif;color:var(--ink);text-decoration:none}
+.logo svg{width:22px;height:28px}
+.tel{color:var(--mute);font-size:15px}
+section{padding-block:clamp(40px,6vw,72px)}
+.top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:start;padding-top:clamp(24px,4vw,48px)}
+.intro{font-size:clamp(19px,1.6vw,21px);line-height:1.5;color:var(--mute);margin-top:16px}
+.top img{aspect-ratio:8/5;margin-top:32px}
+form{display:grid;gap:4px;background:#fff;padding:32px;border-radius:8px}
+label{display:block;font-weight:600;font-size:16px;margin:12px 0 6px}
+input{width:100%;font:inherit;font-size:17px;padding:12px 14px;min-height:50px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
+input:focus{outline:2px solid var(--co);outline-offset:1px}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:15px;margin-top:16px}
+.check input{width:22px;height:22px;min-height:22px;margin-top:2px;flex:none}
+button{min-height:52px;font:600 16px Manrope,sans-serif;background:var(--co);color:#fff;border:0;border-radius:8px;cursor:pointer;margin-top:8px}
+button:hover{background:var(--cod)}
+button:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+.small{font-size:14px;color:var(--mute);line-height:1.5;margin:8px 0 0}
+.price-list{margin-top:32px;border-top:2px solid var(--ink)}
+.row{display:grid;grid-template-columns:140px minmax(0,1fr) auto;gap:24px;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.row h3{font:600 22px Manrope,sans-serif;margin:0}
+.row p{margin:0;color:var(--mute)}
+.row .pr{font:600 24px Manrope,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right}
+.row .pr small{display:block;font:400 14px "Source Sans 3",sans-serif;color:var(--mute)}
+details{margin-top:24px;border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:600 17px Manrope,sans-serif;padding:14px 0}
+summary:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+details p{font-size:16px;color:var(--mute)}
+.how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.how img{aspect-ratio:4/3}
+ol{margin:24px 0 0;padding-left:1.2em}
+ol li{margin-bottom:12px}
+footer{padding-block:32px;font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
+@media(max-width:800px){.top,.how{grid-template-columns:minmax(0,1fr);gap:32px}.how img{order:-1}form{padding:24px 20px}body{font-size:17px}}
+@media(max-width:600px){.row{grid-template-columns:minmax(0,1fr) auto;gap:6px 16px}.row h3{grid-column:1;grid-row:1}.row .pr{grid-column:2;grid-row:1}.row p{grid-column:1/-1;grid-row:2;font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="w">
+ <a class="logo" href="#"><svg viewBox="0 0 70 92" aria-hidden="true"><defs><clipPath id="dc"><path d="M35 8C35 8 6 42 6 58a29 29 0 0 0 58 0C64 42 35 8 35 8Z"/></clipPath></defs><g clip-path="url(#dc)"><rect y="52" width="70" height="40" fill="#1450c8"/></g><path d="M35 8C35 8 6 42 6 58a29 29 0 0 0 58 0C64 42 35 8 35 8Z" fill="none" stroke="#1450c8" stroke-width="5"/><circle cx="56" cy="14" r="8" fill="#ffd43b"/></svg>Lekka Woda</a>
+ <span class="tel">Telefon: do uzupełnienia</span>
+</div></header>
+
+<main>
+<div class="w top">
+ <div>
+  <h1>Zmiękczanie i filtracja wody dla domu</h1>
+  <p class="intro">Przyjeżdżamy, badamy wodę z Twojego kranu i dobieramy zestaw. Montaż i serwis robimy sami.</p>
+  <img src="../img/kuchnia-kran.jpg" alt="Zlew kuchenny z baterią przy oknie" width="1400" height="875">
+ </div>
+ <form id="f" novalidate>
+  <h2 style="font-size:24px">Bezpłatne badanie wody</h2>
+  <p class="small" style="margin:4px 0 0;font-size:16px">Twardość, przewodność i wolny chlor. Wynik zostaje u Ciebie.</p>
+  <label for="imie">Imię</label><input id="imie" autocomplete="given-name">
+  <label for="tel">Telefon</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel">
+  <label for="kod">Miejscowość lub kod pocztowy</label><input id="kod" autocomplete="postal-code">
+  <label class="check"><input type="checkbox" id="zgoda"> Wyrażam zgodę na kontakt telefoniczny w celu umówienia wizyty i przedstawienia oferty. Zgodę mogę wycofać w każdej chwili.</label>
+  <button type="submit">Umów badanie wody</button>
+  <p class="small">Administrator danych: SMARTCORE sp. z o.o., ul. Szlak 77/222, 31-153 Kraków. Dane służą wyłącznie do kontaktu w sprawie wizyty. Prawa i szczegóły w polityce prywatności.</p>
+  <p id="msg" class="small" role="status" style="color:var(--ink)"></p>
+ </form>
+</div>
+
+<section><div class="w">
+ <h2>Zestawy i ceny z montażem</h2>
+ <div class="price-list">
+  <div class="row"><h3>Miękka</h3><p>Zmiękczacz na cały dom. Mniej kamienia w czajniku, pralce, zmywarce, kotle i na bateriach.</p><div class="pr">13 990 zł<small>brutto</small></div></div>
+  <div class="row"><h3>Czysta</h3><p>Zmiękczacz oraz filtr odwróconej osmozy pod zlewem, z mineralizatorem i osobną wylewką. Woda do picia i gotowania z kranu.</p><div class="pr">15 990 zł<small>brutto</small></div></div>
+  <div class="row"><h3>Pewna</h3><p>Zmiękczacz, odwrócona osmoza i lampa UV-C do dezynfekcji wody na wejściu do domu. Polecana przy własnej studni.</p><div class="pr">18 290 zł<small>brutto</small></div></div>
+ </div>
+ <details><summary>Co jest w urządzeniach</summary>
+  <p><b>Zmiękczacz:</b> monosferyczna żywica jonowymienna, montaż na wejściu wody do budynku, eksploatacja: sól regeneracyjna.</p>
+  <p><b>Odwrócona osmoza:</b> 7 stopni filtracji, membrana do ok. 278 l na dobę, wkład węglowy z łupin kokosa, mineralizator, zbiornik 12 l. Produkcja w Polsce, atest higieniczny PZH (wg producenta).</p>
+  <p><b>Lampa UV:</b> UV-C ok. 254 nm, do 99% bakterii i wirusów (dane producenta), bez dodawania chemii, komora ze stali AISI 304.</p>
+ </details>
+ <p class="small" style="margin-top:16px">Filtr do picia i lampę UV montujemy tylko razem ze zmiękczaczem. Eksploatacja wymaga soli, wymiany wkładów i żarnika UV.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="w how">
+ <div>
+  <h2>Jak to wygląda</h2>
+  <ol>
+   <li>Zostawiasz numer, oddzwaniamy i ustalamy dzień oraz godzinę.</li>
+   <li>Na wizycie pytamy o źródło wody, domowników i urządzenia, a potem badamy wodę.</li>
+   <li>Pokazujemy wynik i zestaw, który ma sens przy Twojej wodzie.</li>
+   <li>Montujemy, uruchamiamy i przypominamy o soli, wkładach i przeglądach.</li>
+  </ol>
+ </div>
+ <img src="../img/instalator.jpg" alt="Instalator przy rurach pod zlewem" loading="lazy">
+</div></section>
+</main>
+
+<footer><div class="w">Lekka Woda jest marką SMARTCORE sp. z o.o., ul. Szlak 77/222, 31-153 Kraków · NIP 6762731685, REGON 546119540, KRS 0001277475, kapitał zakładowy 5 000 zł · Sąd Rejonowy dla Krakowa-Śródmieścia w Krakowie, XI Wydział Gospodarczy KRS · Polityka prywatności: do uzupełnienia · Zdjęcia: Unsplash, Pexels</div></footer>
+
+<script>
+{
+const f=document.getElementById('f'),m=document.getElementById('msg');
+f.addEventListener('submit',e=>{e.preventDefault();
+ if(document.getElementById('tel').value.replace(/\D/g,'').length<9){m.textContent='Podaj numer telefonu (9 cyfr).';return;}
+ if(!document.getElementById('zgoda').checked){m.textContent='Zaznacz zgodę na kontakt, żebyśmy mogli oddzwonić.';return;}
+ m.textContent='To wersja robocza, zgłoszenie nie zostało wysłane.';});
+}
+</script>
+</body>
+</html>

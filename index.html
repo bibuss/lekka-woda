@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lekka Woda strona</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#faf9f6;--white:#fff;--ink:#182b36;--mute:#52636d;--co:#1450c8;--cod:#103f9e;--water:#eaf2f5;--line:#d8e1e3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,system-ui,sans-serif;font-weight:600;margin:0}
+h1{font-size:clamp(36px,4.6vw,56px);line-height:1.1;letter-spacing:-.025em;max-width:18ch;text-wrap:balance}
+h2{font-size:clamp(28px,3vw,36px);line-height:1.18;letter-spacing:-.02em;max-width:24ch;text-wrap:balance}
+h3{font-size:clamp(20px,1.8vw,22px);line-height:1.25}
+p{margin:0 0 16px;max-width:58ch}
+a{color:var(--co)}
+img{display:block;max-width:100%;border-radius:8px;object-fit:cover;width:100%}
+.w{max-width:1160px;margin:0 auto;padding-inline:max(5vw,16px)}
+section{padding-block:clamp(56px,8vw,96px)}
+.intro{margin-top:18px;font-size:clamp(19px,1.6vw,21px);line-height:1.5;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);line-height:1.5}
+.nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .w{display:flex;align-items:center;gap:24px;min-height:68px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:8px;font:600 20px Manrope,sans-serif;color:var(--ink);text-decoration:none;letter-spacing:-.01em}
+.logo svg{width:22px;height:28px}
+.links{display:flex;gap:24px;margin-left:auto;font-size:16px}
+.links a{color:var(--ink);text-decoration:none}
+.links a:hover{color:var(--co)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:8px;background:var(--co);color:#fff;font:600 16px Manrope,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:var(--cod)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--co);outline-offset:3px}
+.nav .btn{min-height:44px;padding:0 18px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center;padding-block:clamp(40px,6vw,80px)}
+.hero img{aspect-ratio:1/1}
+.act{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-top:32px}
+.act a.plain{font-weight:600;color:var(--ink)}
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:start}
+.rows{margin-top:32px;border-top:1px solid var(--line)}
+.rows div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:24px;padding:20px 0;border-bottom:1px solid var(--line)}
+.rows p{margin:0;color:var(--mute)}
+.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:40px}
+.pk{padding:32px 28px;border-top:2px solid var(--ink)}
+.pk.mid{background:var(--water);border-top-color:var(--co)}
+.pk .price{font:600 36px/1 Manrope,sans-serif;letter-spacing:-.02em;margin:16px 0 4px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pk .vat{font-size:14px;color:var(--mute);margin-bottom:20px}
+.pk ul{margin:0;padding-left:1.1em}
+.pk li{margin-bottom:6px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:600 18px/1.4 Manrope,sans-serif;padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";font-size:22px;line-height:1;color:var(--co)}
+details[open] summary::after{content:"–"}
+details>div{padding-bottom:20px}
+.calc{border-top:1px solid var(--line);margin-top:40px}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+label{display:block;font-weight:600;font-size:16px;margin:16px 0 8px}
+input,select,textarea{width:100%;font:inherit;font-size:17px;padding:12px 14px;min-height:50px;border:1px solid var(--line);border-radius:8px;background:var(--white);color:var(--ink)}
+input[type=range]{padding:0;border:0;background:none;accent-color:var(--co)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--co);outline-offset:1px}
+.big{font:600 clamp(40px,5vw,56px)/1 Manrope,sans-serif;letter-spacing:-.02em;white-space:nowrap}
+.steps{margin:32px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.steps b{font:600 18px Manrope,sans-serif;color:var(--co)}
+.steps p{margin:0}
+.steps strong{display:block;font-family:Manrope,sans-serif;font-weight:600}
+.spec{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 24px;margin:0;font-size:16px}
+.spec dt{color:var(--mute)}
+.spec dd{margin:0}
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:64px}
+.contact{background:var(--water)}
+.contact .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+.contact img{aspect-ratio:4/5;height:100%}
+form{display:grid;gap:4px;background:var(--white);padding:32px;border-radius:8px}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:16px;margin-top:16px}
+.check input{width:22px;min-height:22px;height:22px;margin-top:2px;flex:none}
+#ok{margin:12px 0 0;font-size:16px}
+footer{padding-block:40px;font-size:15px;color:var(--mute);border-top:1px solid var(--line)}
+footer .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+footer b{color:var(--ink);font-family:Manrope,sans-serif;font-weight:600}
+@media(max-width:900px){.links{display:none}.packs{grid-template-columns:minmax(0,1fr)}.faq{grid-template-columns:minmax(0,1fr);gap:24px}}
+@media(max-width:760px){.hero,.split,.cgrid,.contact .split,footer .w{grid-template-columns:minmax(0,1fr);gap:32px}.hero img{aspect-ratio:4/3}.rows div{grid-template-columns:minmax(0,1fr);gap:4px}.contact img{display:none}body{font-size:17px}form{padding:24px 20px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="w">
+ <a class="logo" href="#top"><svg viewBox="0 0 70 92" aria-hidden="true"><defs><clipPath id="dc"><path d="M35 8C35 8 6 42 6 58a29 29 0 0 0 58 0C64 42 35 8 35 8Z"/></clipPath></defs><g clip-path="url(#dc)"><rect y="52" width="70" height="40" fill="#1450c8"/></g><path d="M35 8C35 8 6 42 6 58a29 29 0 0 0 58 0C64 42 35 8 35 8Z" fill="none" stroke="#1450c8" stroke-width="5"/><circle cx="56" cy="14" r="8" fill="#ffd43b"/></svg>Lekka Woda</a>
+ <nav class="links"><a href="#zestawy">Zestawy</a><a href="#montaz">Montaż</a><a href="#pytania">Pytania</a></nav>
+ <a class="btn" href="#kontakt">Umów badanie wody</a>
+</div></header>
+
+<main id="top">
+<div class="w hero">
+ <div>
+  <h1>Miękka woda w całym domu, dobra woda z kranu</h1>
+  <p class="intro">Zmiękczacz, filtr odwróconej osmozy i lampa UV, dobrane po badaniu Twojej wody. Montujemy i serwisujemy sami.</p>
+  <div class="act"><a class="btn" href="#kontakt">Umów bezpłatne badanie</a><a class="plain" href="#zestawy">Zestawy i ceny</a></div>
+ </div>
+ <img src="img/kuchnia-kran.jpg" alt="Zlew kuchenny z baterią przy oknie" width="1400" height="1400">
+</div>
+
+<section id="problem" style="padding-top:clamp(24px,4vw,48px)"><div class="w split">
+ <img src="img/prysznic.jpg" alt="Prysznic w łazience oświetlonej światłem z okna" style="aspect-ratio:4/5" loading="lazy">
+ <div>
+  <h2>Twardą wodę widać w kuchni, w łazience i w rachunkach</h2>
+  <p class="intro">Wapń i magnez przy podgrzewaniu tworzą kamień. Część widać od razu, reszta odkłada się na grzałkach i w kotle.</p>
+  <div class="rows">
+   <div><h3>Urządzenia</h3><p>Osad w czajniku i ekspresie, kamień na grzałkach pralki, zmywarki i w wymienniku kotła.</p></div>
+   <div><h3>Łazienka i pranie</h3><p>Białe zacieki na kabinie i bateriach, zarośnięte perlatory, sztywne ręczniki, więcej proszku i płynów.</p></div>
+   <div><h3>Woda do picia</h3><p>Zgrzewki z marketu, kaucja za butelki i noszenie ich do domu oraz z powrotem do automatu.</p></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="zestawy" style="background:var(--white)"><div class="w">
+ <h2>Trzy zestawy, ceny z montażem</h2>
+ <p class="intro">Każdy zestaw zaczyna się od zmiękczacza. Filtr do picia i lampę UV montujemy tylko razem z nim.</p>
+ <div class="packs">
+  <div class="pk"><h3>Miękka</h3><div class="price">13 990 zł</div><div class="vat">brutto, z montażem</div><ul><li>Zmiękczacz na cały dom</li><li>Mniej kamienia w AGD, kotle i na armaturze</li><li>Mniej detergentów, rzadsze odkamienianie</li></ul></div>
+  <div class="pk mid"><h3>Czysta</h3><div class="price">15 990 zł</div><div class="vat">brutto, z montażem</div><ul><li>Wszystko z zestawu Miękka</li><li>Odwrócona osmoza pod zlewem, 7 stopni filtracji</li><li>Mineralizator i osobna wylewka</li><li>Woda do picia i gotowania z kranu</li></ul></div>
+  <div class="pk"><h3>Pewna</h3><div class="price">18 290 zł</div><div class="vat">brutto, z montażem</div><ul><li>Wszystko z zestawu Czysta</li><li>Lampa UV-C na wejściu wody do domu</li><li>Dezynfekcja bez dodawania chemii</li><li>Polecana przy własnej studni</li></ul></div>
+ </div>
+ <p class="note" style="margin-top:24px">Urządzenia wymagają eksploatacji: soli do zmiękczacza, wymiany wkładów osmozy i żarnika UV.</p>
+ <details class="calc">
+  <summary>Policz, ile dziś kosztuje Cię woda w butelkach</summary>
+  <div class="cgrid">
+   <div>
+    <label for="zg">Zgrzewki tygodniowo: <span id="zgv">3</span></label>
+    <input type="range" id="zg" min="0" max="10" step="1" value="3">
+    <label for="cena">Cena zgrzewki 6 × 1,5 l bez kaucji, zł</label>
+    <input type="number" id="cena" min="0" step="0.5" value="12" style="max-width:10em">
+   </div>
+   <div aria-live="polite">
+    <div class="big" id="mies">195 zł</div>
+    <p style="margin-top:8px">miesięcznie przy kasie</p>
+    <p class="note" id="kau"></p>
+    <p class="note" id="rok" style="margin:0"></p>
+   </div>
+  </div>
+ </details>
+</div></section>
+
+<section id="montaz"><div class="w split">
+ <div>
+  <h2>Od telefonu do wody z kranu</h2>
+  <ol class="steps">
+   <li><b>1</b><p><strong>Termin</strong>Zostawiasz numer, oddzwaniamy i ustalamy dzień oraz godzinę.</p></li>
+   <li><b>2</b><p><strong>Rozmowa</strong>Źródło wody, liczba domowników, urządzenia, gdzie widać kamień.</p></li>
+   <li><b>3</b><p><strong>Badanie na miejscu</strong>Twardość, przewodność (TDS/EC) i wolny chlor. Wynik zapisujemy na karcie.</p></li>
+   <li><b>4</b><p><strong>Dobór i montaż</strong>Pokazujemy zestaw, który ma sens przy Twojej wodzie, i montujemy go.</p></li>
+   <li><b>5</b><p><strong>Serwis</strong>Przypominamy o soli, wkładach i przeglądach.</p></li>
+  </ol>
+ </div>
+ <div>
+  <img src="img/instalator.jpg" alt="Instalator przy rurach pod zlewem" style="aspect-ratio:4/3" loading="lazy">
+  <div style="margin-top:32px;border-top:1px solid var(--line)">
+   <details><summary>Zmiękczacz</summary><div><dl class="spec"><dt>Złoże</dt><dd>monosferyczna żywica jonowymienna</dd><dt>Montaż</dt><dd>na wejściu wody do budynku</dd><dt>Eksploatacja</dt><dd>sól regeneracyjna</dd></dl></div></details>
+   <details><summary>Odwrócona osmoza</summary><div><dl class="spec"><dt>Filtracja</dt><dd>7 stopni</dd><dt>Membrana</dt><dd>do ok. 278 l na dobę</dd><dt>Wkłady</dt><dd>węgiel z łupin kokosa, mineralizator, wkład bioceramiczny ICB 2100</dd><dt>Zbiornik</dt><dd>12 l, podwójna wylewka</dd><dt>Pochodzenie</dt><dd>produkcja w Polsce, atest higieniczny PZH (wg producenta)</dd></dl></div></details>
+   <details><summary>Lampa UV</summary><div><dl class="spec"><dt>Promieniowanie</dt><dd>UV-C, ok. 254 nm</dd><dt>Skuteczność</dt><dd>do 99% bakterii i wirusów (dane producenta)</dd><dt>Komora</dt><dd>stal nierdzewna AISI 304</dd><dt>Ciśnienie</dt><dd>do 6–10 bar</dd></dl></div></details>
+  </div>
+ </div>
+</div></section>
+
+<section id="pytania" style="background:var(--white)"><div class="w faq">
+ <h2>Pytania</h2>
+ <div style="border-top:1px solid var(--line)">
+  <details open><summary>Czy mogę kupić sam filtr do picia albo samą lampę UV?</summary><div><p>Nie. Osmoza i lampa UV pracują jako dodatek do zmiękczacza, dlatego są tylko w zestawach Czysta i Pewna. Sam zmiękczacz można kupić osobno.</p></div></details>
+  <details><summary>Ile kosztuje badanie wody?</summary><div><p>Nic. Badanie robimy podczas wizyty, a wynik zostaje u Ciebie niezależnie od decyzji.</p></div></details>
+  <details><summary>Czy cena obejmuje montaż?</summary><div><p>Tak, wszystkie ceny zestawów są cenami brutto z montażem.</p></div></details>
+  <details><summary>Mam własną studnię. Który zestaw?</summary><div><p>Przy wodzie ze studni ryzyko skażenia mikrobiologicznego jest najwyższe, dlatego warto rozważyć zestaw Pewna z lampą UV.</p></div></details>
+  <details><summary>Czy woda po osmozie nie jest „pusta”?</summary><div><p>Jeden ze stopni filtracji to mineralizator, który przywraca wodzie wapń i magnez.</p></div></details>
+  <details><summary>Co z obsługą po montażu?</summary><div><p>Zmiękczacz potrzebuje soli, osmoza wymiany wkładów, a lampa UV wymiany żarnika. Przypominamy o terminach i robimy serwis.</p></div></details>
+ </div>
+</div></section>
+
+<section class="contact" id="kontakt"><div class="w split">
+ <img src="img/nalewanie.jpg" alt="Kobieta nalewa wodę z kranu w kuchni" loading="lazy">
+ <form id="f" novalidate>
+  <h2 style="margin-bottom:8px">Umów bezpłatne badanie wody</h2>
+  <p class="note" style="font-size:16px">Oddzwonimy i ustalimy termin wizyty. Badanie trwa kilkanaście minut.</p>
+  <label for="imie">Imię</label><input id="imie" autocomplete="given-name">
+  <label for="tel">Telefon</label><input id="tel" type="tel" inputmode="tel" autocomplete="tel">
+  <label for="kod">Miejscowość lub kod pocztowy</label><input id="kod" autocomplete="postal-code">
+  <label for="zrodlo">Skąd jest woda?</label><select id="zrodlo"><option>Wodociąg</option><option>Własna studnia</option><option>Nie wiem</option></select>
+  <label class="check"><input type="checkbox" id="zgoda"> Wyrażam zgodę na kontakt telefoniczny w celu umówienia wizyty i przedstawienia oferty. Zgodę mogę wycofać w każdej chwili.</label>
+  <p class="note" style="margin:8px 0 16px">Administratorem danych jest SMARTCORE sp. z o.o., ul. Szlak 77/222, 31-153 Kraków. Dane służą do kontaktu w sprawie wizyty. Masz prawo dostępu do danych, ich poprawienia, usunięcia i skargi do Prezesa UODO. Szczegóły w polityce prywatności.</p>
+  <button class="btn" type="submit">Poproś o termin</button>
+  <p id="ok" role="status"></p>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="w">
+ <div><b>Lekka Woda</b><br>Zmiękczanie, odwrócona osmoza i dezynfekcja UV dla domu. Montaż i serwis.</div>
+ <div><b>Firma</b><br>Lekka Woda jest marką SMARTCORE sp. z o.o., ul. Szlak 77/222, 31-153 Kraków<br>NIP 6762731685, REGON 546119540, KRS 0001277475, kapitał zakładowy 5 000 zł<br>Sąd Rejonowy dla Krakowa-Śródmieścia w Krakowie, XI Wydział Gospodarczy KRS<br>Telefon: do uzupełnienia</div>
+ <div><b>Informacje</b><br>Polityka prywatności: do uzupełnienia<br>Zdjęcia: Unsplash, Pexels</div>
+</div></footer>
+
+<script>
+{
+const zg=document.getElementById('zg'),cena=document.getElementById('cena'),fmt=n=>Math.round(n).toLocaleString('pl-PL');
+const calc=()=>{const z=+zg.value,c=Math.max(0,+cena.value||0),wk=52/12,k=3,m=z*(c+k)*wk;
+ document.getElementById('zgv').textContent=z;document.getElementById('mies').textContent=fmt(m)+' zł';
+ document.getElementById('kau').textContent=`W tym ${fmt(z*k*wk)} zł kaucji (0,50 zł za butelkę), która wraca dopiero po oddaniu butelek w sklepie.`;
+ document.getElementById('rok').textContent=`Co miesiąc wnosisz do domu około ${fmt(z*9*wk)} kg wody i wynosisz ${fmt(z*6*wk)} pustych butelek. W 5 lat to ${fmt(z*52*5)} zgrzewek.`;};
+zg.addEventListener('input',calc);cena.addEventListener('input',calc);calc();
+const f=document.getElementById('f'),ok=document.getElementById('ok');
+f.addEventListener('submit',e=>{e.preventDefault();
+ if(document.getElementById('tel').value.replace(/\D/g,'').length<9){ok.textContent='Podaj numer telefonu (9 cyfr).';return;}
+ if(!document.getElementById('zgoda').checked){ok.textContent='Zaznacz zgodę na kontakt, żebyśmy mogli oddzwonić.';return;}
+ ok.textContent='To wersja robocza, zgłoszenie nie zostało wysłane.';});
+}
+</script>
+</body>
+</html>
