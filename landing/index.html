@@ -12,10 +12,10 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
 h1,h2{font-family:Manrope,system-ui,sans-serif;font-weight:600;margin:0}
-h1{font-size:clamp(34px,4.4vw,48px);line-height:1.12;letter-spacing:-.025em;max-width:20ch}
+h1{font-size:clamp(34px,4.4vw,48px);line-height:1.12;letter-spacing:-.025em;max-width:20ch;text-wrap:balance}
 h2{font-size:clamp(28px,3vw,36px);line-height:1.18;letter-spacing:-.02em}
 p{margin:0 0 16px;max-width:56ch}
-img{display:block;width:100%;max-width:100%;border-radius:8px;object-fit:cover}
+img{display:block;width:100%;max-width:100%;height:auto;border-radius:8px;object-fit:cover}
 .w{max-width:1040px;margin:0 auto;padding-inline:max(5vw,16px)}
 header .w{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:68px;flex-wrap:wrap}
 .logo{display:flex;align-items:center;gap:8px;font:600 20px Manrope,sans-serif;color:var(--ink);text-decoration:none}
@@ -24,7 +24,7 @@ header .w{display:flex;justify-content:space-between;align-items:center;gap:12px
 section{padding-block:clamp(40px,6vw,72px)}
 .top{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:56px;align-items:start;padding-top:clamp(24px,4vw,48px)}
 .intro{font-size:clamp(19px,1.6vw,21px);line-height:1.5;color:var(--mute);margin-top:16px}
-.top img{aspect-ratio:8/5;margin-top:32px}
+.top img{aspect-ratio:4/3;margin-top:32px}
 form{display:grid;gap:4px;background:#fff;padding:32px;border-radius:8px}
 label{display:block;font-weight:600;font-size:16px;margin:12px 0 6px}
 input{width:100%;font:inherit;font-size:17px;padding:12px 14px;min-height:50px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink)}
@@ -63,9 +63,9 @@ footer{padding-block:32px;font-size:14px;color:var(--mute);border-top:1px solid 
 <main>
 <div class="w top">
  <div>
-  <h1>Zmiękczanie i filtracja wody dla domu</h1>
+  <h1>Zmiękczanie i&nbsp;filtracja wody dla domu</h1>
   <p class="intro">Przyjeżdżamy, badamy wodę z Twojego kranu i dobieramy zestaw. Montaż i serwis robimy sami.</p>
-  <img src="../img/kuchnia-kran.jpg" alt="Zlew kuchenny z baterią przy oknie" width="1400" height="875">
+  <img src="../img/kuchnia-kran.jpg" alt="Zlew kuchenny z baterią przy oknie" width="1400" height="1050">
  </div>
  <form id="f" novalidate>
   <h2 style="font-size:24px">Bezpłatne badanie wody</h2>
@@ -81,7 +81,7 @@ footer{padding-block:32px;font-size:14px;color:var(--mute);border-top:1px solid 
 </div>
 
 <section><div class="w">
- <h2>Zestawy i ceny z montażem</h2>
+ <h2>Zestawy i&nbsp;ceny z&nbsp;montażem</h2>
  <div class="price-list">
   <div class="row"><h3>Miękka</h3><p>Zmiękczacz na cały dom. Mniej kamienia w czajniku, pralce, zmywarce, kotle i na bateriach.</p><div class="pr">13 990 zł<small>brutto</small></div></div>
   <div class="row"><h3>Czysta</h3><p>Zmiękczacz oraz filtr odwróconej osmozy pod zlewem, z mineralizatorem i osobną wylewką. Woda do picia i gotowania z kranu.</p><div class="pr">15 990 zł<small>brutto</small></div></div>
@@ -109,7 +109,7 @@ footer{padding-block:32px;font-size:14px;color:var(--mute);border-top:1px solid 
 </div></section>
 </main>
 
-<footer><div class="w">Lekka Woda jest marką SMARTCORE sp. z o.o., ul. Szlak 77/222, 31-153 Kraków · NIP 6762731685, REGON 546119540, KRS 0001277475, kapitał zakładowy 5 000 zł · Sąd Rejonowy dla Krakowa-Śródmieścia w Krakowie, XI Wydział Gospodarczy KRS · Polityka prywatności: do uzupełnienia · Zdjęcia: Unsplash, Pexels</div></footer>
+<footer><div class="w">Lekka Woda jest marką SMARTCORE sp. z o.o., ul. Szlak 77/222, 31-153 Kraków · NIP 6762731685, REGON 546119540, KRS 0001277475, kapitał zakładowy 5&nbsp;000 zł · Sąd Rejonowy dla Krakowa-Śródmieścia w Krakowie, XI Wydział Gospodarczy KRS · Polityka prywatności: do uzupełnienia · Zdjęcia: Unsplash, Pexels</div></footer>
 
 <script>
 {

@@ -18,7 +18,7 @@ h2{font-size:clamp(28px,3vw,36px);line-height:1.18;letter-spacing:-.02em;max-wid
 h3{font-size:clamp(20px,1.8vw,22px);line-height:1.25}
 p{margin:0 0 16px;max-width:58ch}
 a{color:var(--co)}
-img{display:block;max-width:100%;border-radius:8px;object-fit:cover;width:100%}
+img{display:block;max-width:100%;border-radius:8px;object-fit:cover;width:100%;height:auto}
 .w{max-width:1160px;margin:0 auto;padding-inline:max(5vw,16px)}
 section{padding-block:clamp(56px,8vw,96px)}
 .intro{margin-top:18px;font-size:clamp(19px,1.6vw,21px);line-height:1.5;color:var(--mute)}
@@ -34,8 +34,9 @@ section{padding-block:clamp(56px,8vw,96px)}
 .btn:hover{background:var(--cod)}
 .btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--co);outline-offset:3px}
 .nav .btn{min-height:44px;padding:0 18px}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center;padding-block:clamp(40px,6vw,80px)}
-.hero img{aspect-ratio:1/1}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center;padding-block:clamp(32px,5vw,64px)}
+.hero img{aspect-ratio:4/3;max-height:520px;object-position:50% 60%}
+.hero h1{font-size:clamp(34px,3.4vw,48px);max-width:none}
 .act{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-top:32px}
 .act a.plain{font-weight:600;color:var(--ink)}
 .split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;align-items:start}
@@ -72,7 +73,7 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--co);outline-offs
 .faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:64px}
 .contact{background:var(--water)}
 .contact .split{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
-.contact img{aspect-ratio:4/5;height:100%}
+.contact img{aspect-ratio:4/5;height:100%;object-position:72% 50%}
 form{display:grid;gap:4px;background:var(--white);padding:32px;border-radius:8px}
 .check{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:16px;margin-top:16px}
 .check input{width:22px;min-height:22px;height:22px;margin-top:2px;flex:none}
@@ -80,8 +81,9 @@ form{display:grid;gap:4px;background:var(--white);padding:32px;border-radius:8px
 footer{padding-block:40px;font-size:15px;color:var(--mute);border-top:1px solid var(--line)}
 footer .w{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
 footer b{color:var(--ink);font-family:Manrope,sans-serif;font-weight:600}
-@media(max-width:900px){.links{display:none}.packs{grid-template-columns:minmax(0,1fr)}.faq{grid-template-columns:minmax(0,1fr);gap:24px}}
+@media(max-width:900px){.links{display:none}.nav .btn{margin-left:auto}.packs{grid-template-columns:minmax(0,1fr)}.faq{grid-template-columns:minmax(0,1fr);gap:24px}}
 @media(max-width:760px){.hero,.split,.cgrid,.contact .split,footer .w{grid-template-columns:minmax(0,1fr);gap:32px}.hero img{aspect-ratio:4/3}.rows div{grid-template-columns:minmax(0,1fr);gap:4px}.contact img{display:none}body{font-size:17px}form{padding:24px 20px}}
+@media(max-width:480px){.nav .w{gap:12px;flex-wrap:nowrap}.nav .btn{padding:0 14px;font-size:15px}}
 </style>
 </head>
 <body>
@@ -94,17 +96,17 @@ footer b{color:var(--ink);font-family:Manrope,sans-serif;font-weight:600}
 <main id="top">
 <div class="w hero">
  <div>
-  <h1>Miękka woda w całym domu, dobra woda z kranu</h1>
+  <h1>Miękka woda w&nbsp;całym domu, dobra woda z&nbsp;kranu</h1>
   <p class="intro">Zmiękczacz, filtr odwróconej osmozy i lampa UV, dobrane po badaniu Twojej wody. Montujemy i serwisujemy sami.</p>
   <div class="act"><a class="btn" href="#kontakt">Umów bezpłatne badanie</a><a class="plain" href="#zestawy">Zestawy i ceny</a></div>
  </div>
- <img src="img/kuchnia-kran.jpg" alt="Zlew kuchenny z baterią przy oknie" width="1400" height="1400">
+ <img src="img/kuchnia-kran.jpg" alt="Zlew kuchenny z baterią przy oknie" width="1400" height="1050">
 </div>
 
 <section id="problem" style="padding-top:clamp(24px,4vw,48px)"><div class="w split">
  <img src="img/prysznic.jpg" alt="Prysznic w łazience oświetlonej światłem z okna" style="aspect-ratio:4/5" loading="lazy">
  <div>
-  <h2>Twardą wodę widać w kuchni, w łazience i w rachunkach</h2>
+  <h2>Twardą wodę widać w&nbsp;kuchni, w&nbsp;łazience i&nbsp;w&nbsp;rachunkach</h2>
   <p class="intro">Wapń i magnez przy podgrzewaniu tworzą kamień. Część widać od razu, reszta odkłada się na grzałkach i w kotle.</p>
   <div class="rows">
    <div><h3>Urządzenia</h3><p>Osad w czajniku i ekspresie, kamień na grzałkach pralki, zmywarki i w wymienniku kotła.</p></div>
@@ -115,7 +117,7 @@ footer b{color:var(--ink);font-family:Manrope,sans-serif;font-weight:600}
 </div></section>
 
 <section id="zestawy" style="background:var(--white)"><div class="w">
- <h2>Trzy zestawy, ceny z montażem</h2>
+ <h2>Trzy zestawy, ceny z&nbsp;montażem</h2>
  <p class="intro">Każdy zestaw zaczyna się od zmiękczacza. Filtr do picia i lampę UV montujemy tylko razem z nim.</p>
  <div class="packs">
   <div class="pk"><h3>Miękka</h3><div class="price">13 990 zł</div><div class="vat">brutto, z montażem</div><ul><li>Zmiękczacz na cały dom</li><li>Mniej kamienia w AGD, kotle i na armaturze</li><li>Mniej detergentów, rzadsze odkamienianie</li></ul></div>
@@ -144,7 +146,7 @@ footer b{color:var(--ink);font-family:Manrope,sans-serif;font-weight:600}
 
 <section id="montaz"><div class="w split">
  <div>
-  <h2>Od telefonu do wody z kranu</h2>
+  <h2>Od telefonu do wody z&nbsp;kranu</h2>
   <ol class="steps">
    <li><b>1</b><p><strong>Termin</strong>Zostawiasz numer, oddzwaniamy i ustalamy dzień oraz godzinę.</p></li>
    <li><b>2</b><p><strong>Rozmowa</strong>Źródło wody, liczba domowników, urządzenia, gdzie widać kamień.</p></li>
@@ -194,7 +196,7 @@ footer b{color:var(--ink);font-family:Manrope,sans-serif;font-weight:600}
 
 <footer><div class="w">
  <div><b>Lekka Woda</b><br>Zmiękczanie, odwrócona osmoza i dezynfekcja UV dla domu. Montaż i serwis.</div>
- <div><b>Firma</b><br>Lekka Woda jest marką SMARTCORE sp. z o.o., ul. Szlak 77/222, 31-153 Kraków<br>NIP 6762731685, REGON 546119540, KRS 0001277475, kapitał zakładowy 5 000 zł<br>Sąd Rejonowy dla Krakowa-Śródmieścia w Krakowie, XI Wydział Gospodarczy KRS<br>Telefon: do uzupełnienia</div>
+ <div><b>Firma</b><br>Lekka Woda jest marką SMARTCORE sp. z o.o., ul. Szlak 77/222, 31-153 Kraków<br>NIP 6762731685, REGON 546119540, KRS 0001277475, kapitał zakładowy 5&nbsp;000 zł<br>Sąd Rejonowy dla Krakowa-Śródmieścia w Krakowie, XI Wydział Gospodarczy KRS<br>Telefon: do uzupełnienia</div>
  <div><b>Informacje</b><br>Polityka prywatności: do uzupełnienia<br>Zdjęcia: Unsplash, Pexels</div>
 </div></footer>
 
